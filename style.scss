@@ -1,0 +1,97 @@
+// Font import
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap');
+
+// Primary
+$color-primary-red-400: hsl(7, 99%, 70%);
+$color-primary-yellow-500: hsl(51, 100%, 49%);
+$color-primary-green-800: hsl(167, 40%, 24%);
+$color-primary-blue-800: hsl(198, 62%, 26%);
+$color-primary-green-500: hsl(167, 34%, 41%);
+
+// Neutral
+$color-grey-950: hsl(212, 27%, 19%);
+$color-grey-600: hsl(213, 9%, 39%);
+$color-grey-550: hsl(232, 10%, 55%);
+$color-grey-400: hsl(210, 4%, 67%);
+$color-white: hsl(0, 100%, 100%);
+
+// Fonts
+$font-primary: 'Fraunces', serif;
+$font-secondary: 'Barlow', sans-serif;
+
+// Spacing
+$spacing-md: 32px;
+
+body {
+    font-family: $font-primary;
+    margin: 0;
+
+}
+
+.hero {
+    background-image: url(images/desktop/image-header.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px;
+    color: $color-white;
+
+    .nav-bar {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+
+        a {
+            color: white;
+            text-decoration: none;
+            font-family: $font-secondary;
+            padding-left: $spacing-md;
+        }
+
+        .nav-button {
+            background-color: white;
+            padding: 15px;
+            border-radius: 30px;
+            border: none;
+            width: 100px;
+            cursor: pointer;
+            font-family: $font-primary;
+            text-transform: uppercase;
+            font-weight: 700;
+            font-size: 12px;
+            color: $color-grey-950;
+            margin-left: $spacing-md;
+        }
+    }
+
+    h1 {
+        font-size: 40px;
+        text-transform: uppercase;
+        letter-spacing: 8px;
+        margin-top: 100px;
+    }
+}
+
+#arrow-dwn {
+    position: absolute;
+    top: 250px;
+    height: auto;
+    width: 35px;
+}
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
