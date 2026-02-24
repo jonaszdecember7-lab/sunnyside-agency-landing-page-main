@@ -351,6 +351,7 @@ footer a:hover {
   .main-content {
     text-align: center;
     margin-bottom: 50px;
+    overflow-x: hidden;
   }
   .main-content .row {
     display: flex;
