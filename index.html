@@ -11,9 +11,23 @@
 </head>
 
 <body>
+
+  <menu class="mobile-menu hidden" >
+    <div class="menu-corner"></div>
+    <nav class="mobile-nav">
+      <a href="">About</a>
+      <a href="">Services</a>
+      <a href="">Projects</a>
+      <a href="" class="nav-button">Contact</a>
+    </nav>
+  </menu>
+
   <header class="hero">
     <div class="nav-bar">
-      <img src="images/logo.svg" alt="Sunnyside Logo">
+
+      <img src="images/logo.svg" alt="Sunnyside Logo" id="main-logo">
+      <img src="images/icon-hamburger.svg" alt="menu-open" class="menu-icon open-menu" aria-expanded="false">
+
       <nav>
         <a href="">About</a>
         <a href="">Services</a>
@@ -142,6 +156,7 @@
       Coded by <a href="https://github.com/jonaszdecember7-lab">Jonasz</a>.
     </div>
   </footer>
+  <script src="script.js"></script> 
 </body>
 
 </html>

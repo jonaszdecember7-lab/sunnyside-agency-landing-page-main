@@ -136,6 +136,8 @@ p {
   color: hsl(212, 27%, 19%);
   text-decoration: none;
   margin-top: 20px;
+  text-transform: uppercase;
+  font-size: 15px;
 }
 .learn-more mark {
   display: inline-block;
@@ -272,4 +274,127 @@ footer a:hover {
 
 .attribution a {
   color: hsl(228, 45%, 44%);
+}
+
+.open-menu {
+  display: none;
+}
+
+.hidden {
+  display: none;
+}
+
+/*-------------------------------Query--------------------------------------*/
+@media (max-width: 750px) {
+  .open-menu {
+    display: block;
+  }
+  header {
+    position: relative;
+    z-index: 1;
+  }
+  menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    z-index: 2;
+    top: 100px;
+    margin: 0 auto;
+    background-color: hsl(0, 100%, 100%);
+    width: 80%;
+    height: 300px;
+    left: 0;
+    right: 0;
+    padding: 10px;
+  }
+  menu .mobile-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+  menu .mobile-nav .nav-button {
+    background-color: hsl(51, 100%, 49%);
+    padding: 15px;
+    border-radius: 30px;
+    border: none;
+    width: 100px;
+    cursor: pointer;
+    font-family: "Fraunces", serif;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-size: 16px;
+    color: hsl(212, 27%, 19%);
+  }
+  menu .mobile-nav a {
+    text-decoration: none;
+    color: hsl(213, 9%, 39%);
+    text-align: center;
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+  }
+  .menu-corner {
+    position: absolute;
+    border-top: 30px solid transparent;
+    border-right: 30px solid hsl(0, 100%, 100%);
+    bottom: 99%;
+    right: 0;
+  }
+  h1 {
+    text-align: center;
+  }
+  nav {
+    display: none;
+  }
+  .main-content {
+    text-align: center;
+    margin-bottom: 50px;
+  }
+  .main-content .row {
+    display: flex;
+    flex-direction: column;
+  }
+  .main-content .row:first-child {
+    flex-direction: column-reverse;
+  }
+  .main-content p {
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    max-width: 300px;
+  }
+  p {
+    text-align: center;
+  }
+  article {
+    width: 100%;
+  }
+  .testimonials {
+    margin-bottom: 50px;
+  }
+  .testimonials .clients {
+    display: flex;
+    flex-direction: column;
+  }
+  .testimonials figure {
+    margin-bottom: 50px;
+  }
+  .collage {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: 0;
+    justify-content: center;
+    width: 100%;
+    max-width: 750px;
+  }
+  .collage img {
+    width: 100%;
+    height: 200px;
+  }
+  .attribution {
+    display: none;
+  }
 }/*# sourceMappingURL=style.css.map */
